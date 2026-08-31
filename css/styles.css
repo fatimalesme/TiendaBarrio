@@ -1,0 +1,121 @@
+/* ===== estilos generales ===== */
+body {
+    /* tipografia basica */
+    font-family: Arial, Helvetica, sans-serif;
+    /* fondo gris muy claro */
+    background-color: #f2f2f2;
+    /* color de texto negro por defecto */
+    color: #000000;
+    margin: 0;
+}
+
+/* ===== cabecera ===== */
+header {
+    /* fondo azul pastel */
+    background-color: #cfe4ff;
+    padding: 25px;
+}
+
+/* texto del header en negro para buena lectura */
+header h1,
+header p {
+    color: #000000;
+}
+
+/* ===== navegacion ===== */
+.navbar {
+    /* fondo blanco */
+    background-color: #ffffff !important;
+    border-bottom: 1px solid #ccc;
+}
+
+/* enlaces del menu en negro */
+.nav-link {
+    color: #000000 !important;
+}
+
+/* enlace activo */
+.nav-link.active {
+    font-weight: bold;
+}
+
+/* ===== migas de pan ===== */
+.breadcrumb {
+    background-color: #e6e6e6;
+    padding: 10px 15px;
+    border-radius: 6px;
+}
+
+/* texto de las migas en negro */
+.breadcrumb a,
+.breadcrumb li {
+    color: #000000;
+}
+
+/* ===== tarjetas ===== */
+.card {
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+/* ===== botones ===== */
+.btn {
+    border-radius: 20px;
+    /* texto blanco en botones */
+    color: #ffffff;
+}
+
+/* boton principal */
+.btn-primary {
+    background-color: #6fa8dc;
+    border: none;
+}
+
+/* boton success */
+.btn-success {
+    background-color: #93c47d;
+    border: none;
+}
+
+/* boton danger */
+.btn-danger {
+    background-color: #e06666;
+    border: none;
+}
+
+/* ===== acordeon ===== */
+.accordion-button {
+    background-color: #f0f0f0;
+    color: #000000;
+}
+
+.accordion-button:not(.collapsed) {
+    background-color: #d9ead3;
+}
+
+/* ===== modal ===== */
+.modal-content {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+/* ===== footer ===== */
+footer {
+    /* fondo oscuro */
+    background-color: #333333;
+    /* texto blanco */
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+
+
+/* ===== responsive ===== */
+@media (max-width: 768px) {
+    header {
+        text-align: center;
+    }
+}
+

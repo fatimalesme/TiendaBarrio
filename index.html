@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- codificacion de caracteres para evitar errores con acentos -->
+    <meta charset="utf-8">
+
+    <!-- viewport para que la web sea responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- bootstrap 5 cargado por cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- css propio del proyecto -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- titulo que aparece en la pestaña -->
+    <title>Mercado La Alhondiga</title>
+</head>
+
+<body>
+
+    <!-- contenedor principal que adapta el contenido -->
+    <div class="container-fluid">
+
+        <!-- cabecera principal del sitio -->
+        <header class="bg-primary text-white text-center p-4">
+            <!-- titulo principal -->
+            <h1>Mercado La Alhondiga</h1>
+            <!-- texto descriptivo -->
+            <p>Productos frescos del barrio</p>
+        </header>
+
+        <!-- menu de navegacion usando navbar de bootstrap -->
+        <nav class="navbar navbar-expand-lg navbar-light bg-light">
+            <div class="container">
+
+                <!-- boton que aparece en pantallas pequeñas -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- enlaces del menu -->
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <!-- enlace activo porque estamos en inicio -->
+                            <a class="nav-link active" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="puestos.html">Puestos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacto.html">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <!-- migas de pan para accesibilidad y orientacion -->
+        <nav aria-label="breadcrumb" class="mt-3">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item active">Inicio</li>
+            </ol>
+        </nav>
+
+        <!-- carrusel de imagenes hecho con bootstrap -->
+        <div id="carouselInicio" class="carousel slide mb-4" data-bs-ride="carousel">
+
+            <!-- botones indicadores del carrusel -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselInicio" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#carouselInicio" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#carouselInicio" data-bs-slide-to="2"></button>
+            </div>
+
+            <!-- imagenes del carrusel -->
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <!-- imagen con texto alternativo para accesibilidad -->
+                    <img src="img/puestoFrutas.jpg" class="d-block w-100" style="height: 500px; object-fit: cover;"
+                        alt="vista general del mercado">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/visstaGen.jpg" class="d-block w-100" style="height: 500px; object-fit: cover;"
+                        alt="puestos del mercado">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/verduras.jpg" class="d-block w-100" style="height: 500px; object-fit: cover;"
+                        alt="productos frescos">
+                </div>
+            </div>
+
+            <!-- controles de anterior y siguiente -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselInicio" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselInicio" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+
+        <!-- seccion multimedia de audio -->
+        <section class="text-center mb-5">
+            <h2>Audio ambiente del mercado</h2>
+
+            <!-- elemento audio sin autoplay -->
+            <audio id="audioMercado" src="media/audioMercado.mp3"></audio>
+
+            <!-- botones que llaman a funciones javascript -->
+            <button class="btn btn-success m-2" onclick="reproducirAudio()">Reproducir</button>
+            <button class="btn btn-danger m-2" onclick="pausarAudio()">Pausar</button>
+        </section>
+
+    </div>
+
+    <!-- pie de pagina -->
+    <footer class="bg-dark text-white text-center p-3">
+        <p>&copy; 2026 Mercado La Alhóndiga.
+            <a href="contacto.html">Contacto</a> |
+            <a href="index.html">Inicio</a> |
+            <a href="puestos.html">Puestos</a>
+        </p>
+    </footer>
+
+    <!-- javascript de bootstrap para componentes interactivos -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- javascript propio para controlar el audio -->
+    <script src="js/audio.js"></script>
+
+</body>
+
+</html>
